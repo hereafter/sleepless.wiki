@@ -35,3 +35,7 @@ The first toggle switch controls whether an icon should be placed in the system 
 
 And the second toggle switch controls if the application cleans all resources including system notification area icon when the main window closes.
 
+**TIPS**
+
+if you leave sleepless enabled before shutdown the PC. next time when you login, the sleepless will remain on until you choose to stop it.
+
