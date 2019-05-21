@@ -4,7 +4,7 @@ Depends on your power plan, your computer may start screensavers, dim screen bri
 With this app, when it it enabled, your PC will run relentlessly. You may free yourself from fiddling power plans constantly.
 
 
-### How to Use:
+## How to Use:
 
 After app starts, you will see the following window
 
@@ -25,5 +25,13 @@ Right click on the icon will bring up a shortcut menu.
 
 ![](https://github.com/hereafter/sleepless/blob/master/docs/screenshots/menu.png)
 
+### Settings
 
+In the main window, click on "..." to reveal the application menu, where "Settings" will lead you to
+
+![](https://github.com/hereafter/sleepless/blob/master/docs/screenshots/settings.png)
+
+The first toggle switch controls whether an icon should be placed in the system notification area.
+
+And the second toggle switch controls if the application cleans all resources including system notification area icon when the main window closes.
 
