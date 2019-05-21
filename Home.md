@@ -4,5 +4,26 @@ Depends on your power plan, your computer may start screensavers, dim screen bri
 With this app, when it it enabled, your PC will run relentlessly. You may free yourself from fiddling power plans constantly.
 
 
+### How to Use:
+
+After app starts, you will see the following window
+
+![](https://github.com/hereafter/sleepless/blob/master/docs/screenshots/off.png)
+
+Click on the Start button to enable sleepless.
+
+![](https://github.com/hereafter/sleepless/blob/master/docs/screenshots/on.png)
+
+This indicates the sleepless is enabled. You may close this window now.
+You may also see an icon in the system notification area, it indicates the sleepless status.
+
+![](https://github.com/hereafter/sleepless/blob/master/docs/screenshots/icon.png)
+
+Click on the icon will launch the main window, showing current status.
+
+Right click on the icon will bring up a shortcut menu.
+
+![](https://github.com/hereafter/sleepless/blob/master/docs/screenshots/menu.png)
+
 
 
